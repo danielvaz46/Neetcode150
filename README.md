@@ -13,6 +13,7 @@ My LeetCode solutions, organized by pattern. Harder problems include a short not
 | 20 | [Valid Parentheses](stack/20-valid-parentheses.py) | stack | Easy | O(n) | O(n) |
 | 36 | [Valid Sudoku](arrays-hashing/36-valid-sudoku.py) | arrays-hashing | Medium | O(1) | O(1) |
 | 49 | [Group Anagrams](arrays-hashing/49-group-anagrams.py) | arrays-hashing | Medium | O(n * k) | O(n * k) |
+| 74 | [Search a 2D Matrix](binary-search/74-search-a-2d-matrix.py) | binary-search | Medium | O(log m + log n) | O(1) |
 | 121 | [Best Time to Buy and Sell Stock](sliding-window/121-best-time-to-buy-and-sell-stock.py) | sliding-window | Easy | O(n) | O(1) |
 | 125 | [Valid Palindrome](two-pointers/125-valid-palindrome.py) | two-pointers | Easy | O(n) | O(1) |
 | 128 | [Longest Consecutive Sequence](arrays-hashing/128-longest-consecutive-sequence.py) | arrays-hashing | Medium | O(n) | O(n) |
@@ -28,6 +29,7 @@ My LeetCode solutions, organized by pattern. Harder problems include a short not
 | 567 | [Permutation in String](sliding-window/567-permutation-in-string.py) | sliding-window | Medium | O(26 * n) | O(1) |
 | 704 | [Binary Search](binary-search/704-binary-search.py) | binary-search | Easy | O(log n) | O(1) |
 | 739 | [Daily Temperatures](stack/739-daily-temperatures.py) | stack | Medium | O(n) | O(n) |
+| 875 | [Koko Eating Bananas](binary-search/875-koko-eating-bananas.py) | binary-search | Medium | O(n log m) | O(1) |
 
 ## Starred (revisit)
 
