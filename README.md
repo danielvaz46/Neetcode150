@@ -11,6 +11,7 @@ My LeetCode solutions, organized by pattern. Harder problems include a short not
 | 11 | [Container With Most Water](two-pointers/11-container-with-most-water.py) | two-pointers | Medium | O(n) | O(1) |
 | 15 | [3Sum](two-pointers/15-3sum.py) | two-pointers | Medium | O(n^2) | O(1) |
 | 20 | [Valid Parentheses](stack/20-valid-parentheses.py) | stack | Easy | O(n) | O(n) |
+| 33 | [Search in Rotated Sorted Array](binary-search/33-search-in-rotated-sorted-array.py) | binary-search | Medium | O(log n) | O(1) |
 | 36 | [Valid Sudoku](arrays-hashing/36-valid-sudoku.py) | arrays-hashing | Medium | O(1) | O(1) |
 | 49 | [Group Anagrams](arrays-hashing/49-group-anagrams.py) | arrays-hashing | Medium | O(n * k) | O(n * k) |
 | 74 | [Search a 2D Matrix](binary-search/74-search-a-2d-matrix.py) | binary-search | Medium | O(log m + log n) | O(1) |
@@ -18,6 +19,7 @@ My LeetCode solutions, organized by pattern. Harder problems include a short not
 | 125 | [Valid Palindrome](two-pointers/125-valid-palindrome.py) | two-pointers | Easy | O(n) | O(1) |
 | 128 | [Longest Consecutive Sequence](arrays-hashing/128-longest-consecutive-sequence.py) | arrays-hashing | Medium | O(n) | O(n) |
 | 150 | [Evaluate Reverse Polish Notation](stack/150-evaluate-reverse-polish-notation.py) | stack | Medium | O(n) | O(n) |
+| 153 | [Find Minimum in Rotated Sorted Array](binary-search/153-find-minimum-in-rotated-sorted-array.py) | binary-search | Medium | O(log n) | O(1) |
 | 155 | [Min Stack](stack/155-min-stack.py) | stack | Medium | O(1) | O(n) |
 | 167 | [Two Sum II - Input Array Is Sorted](two-pointers/167-two-sum-ii-input-array-is-sorted.py) | two-pointers | Medium | O(n) | O(1) |
 | 217 | [Contains Duplicate](arrays-hashing/217-contains-duplicate.py) | arrays-hashing | Easy | O(n) | O(n) |
@@ -30,6 +32,7 @@ My LeetCode solutions, organized by pattern. Harder problems include a short not
 | 704 | [Binary Search](binary-search/704-binary-search.py) | binary-search | Easy | O(log n) | O(1) |
 | 739 | [Daily Temperatures](stack/739-daily-temperatures.py) | stack | Medium | O(n) | O(n) |
 | 875 | [Koko Eating Bananas](binary-search/875-koko-eating-bananas.py) | binary-search | Medium | O(n log m) | O(1) |
+| 981 | [Time Based Key-Value Store](binary-search/981-time-based-key-value-store.py) | binary-search | Medium | set O(1), get O(log n) | O(n) |
 
 ## Starred (revisit)
 
